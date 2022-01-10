@@ -56,4 +56,6 @@ Wit parameters:
 * use 0 if you don't want to ignore the distance to the stop
 * **nb** does not work yet for stations with many stops sharing the same code like the central railway station 
 
-**endpoint**: url to the GraphQL API endpoint, mostly useful if you for some reason run hsldevcom/opentripplanner locally
+#### endpoint
+* url to the GraphQL API endpoint
+* mostly useful if you for some reason run hsldevcom/opentripplanner locally
