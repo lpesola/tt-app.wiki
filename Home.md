@@ -2,12 +2,14 @@
 
 1. have docker installed
 2. clone this repo
-3. edit `stops` and `routes` (not required if you like the defaults or don't mind overriding them)
-   - `routes`: add the names of the routes you want to see, one on each line
-   - `stops`: add one stop per line, starting with the _code_ of the stops (of the forAm Hxxxx, available from hsl.fi and physical stops), comma, and finally the time it takes you to get to the stop, in _minutes_
-   - see the files for examples
-   - **nb**. there's no validation for the inputs yet
-4. `docker build -t tt .`
+3. add your stops to `stops`  (see the example file in /app)
+   * one stop per line, of the form  Hxxxx,15 where
+   * Hxxxx is _code_ of the stop, available from hsl.fi and physical stops
+   * followed by the time it takes to get to the stop  
+   * separated by a colon
+4. edit `routes` (see the example file in /app) 
+   * add one route per line    
+5. `docker build -t tt .`
 
 ## Run
 
